@@ -35,7 +35,7 @@
         },
         {
           "type": "Documentation",
-          "url": "https://benthepythondev00.github.io/snapchat-stories-ops-pack/"
+          "url": "https://github.com/benthepythondev00/snapchat-stories-ops-pack-starter"
         },
         {
           "type": "GitHub",
@@ -44,6 +44,10 @@
         {
           "type": "Postman",
           "url": "https://raw.githubusercontent.com/benthepythondev00/snapchat-stories-ops-pack-starter/main/postman_collection.json"
+        },
+        {
+          "type": "Postman Workspace",
+          "url": "https://www.postman.com/benthepythondev0/snapchat-stories-ops-pack-starter/overview"
         },
         {
           "type": "AI Skill",

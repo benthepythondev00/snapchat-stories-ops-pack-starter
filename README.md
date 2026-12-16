@@ -4,7 +4,7 @@ Review a CSV of Snapchat story metric observations in one command. `story_ops.py
 
 This is the free MIT starter for the [Snapchat Stories Ops Pack](https://benthepythondev.gumroad.com/l/plwkgl?utm_source=github&utm_medium=oss_starter&utm_campaign=snapchat-stories-ops-pack). The CLI covers validation, change math and triage for free. The paid pack adds the 400-row synthetic dataset, an importable 3-node n8n workflow, a Notion workspace blueprint, an ROI spreadsheet calculator and a setup playbook.
 
-Live docs page: [benthepythondev00.github.io/snapchat-stories-ops-pack](https://benthepythondev00.github.io/snapchat-stories-ops-pack/)
+Public Postman workspace: [Snapchat Stories Ops Pack Starter](https://www.postman.com/benthepythondev0/snapchat-stories-ops-pack-starter/overview)
 
 ## Why use it
 

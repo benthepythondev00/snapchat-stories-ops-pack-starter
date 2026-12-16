@@ -61,4 +61,4 @@ The sample rows are synthetic. The CLI does not connect to Snapchat, scrape prof
 
 ## Full pack
 
-The paid [Snapchat Stories Ops Pack](https://benthepythondev.gumroad.com/l/plwkgl?utm_source=github&utm_medium=oss_starter&utm_campaign=snapchat-stories-ops-pack) is $59 one time. It adds a 400-row synthetic dataset, an importable 3-node n8n workflow, a Notion workspace blueprint, an ROI spreadsheet calculator and a setup playbook. Landing page: [benthepythondev00.github.io/snapchat-stories-ops-pack](https://benthepythondev00.github.io/snapchat-stories-ops-pack/).
+The paid [Snapchat Stories Ops Pack](https://benthepythondev.gumroad.com/l/plwkgl?utm_source=github&utm_medium=oss_starter&utm_campaign=snapchat-stories-ops-pack) is $59 one time. It adds a 400-row synthetic dataset, an importable 3-node n8n workflow, a Notion workspace blueprint, an ROI spreadsheet calculator and a setup playbook. Public Postman workspace: [Snapchat Stories Ops Pack Starter](https://www.postman.com/benthepythondev0/snapchat-stories-ops-pack-starter/overview).

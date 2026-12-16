@@ -7,7 +7,7 @@
 - Repository: https://github.com/benthepythondev00/snapchat-stories-ops-pack-starter
 - License: MIT
 - Runtime: Python 3.9+, standard library only
-- Landing page: https://benthepythondev00.github.io/snapchat-stories-ops-pack/
+- Public Postman workspace: https://www.postman.com/benthepythondev0/snapchat-stories-ops-pack-starter/overview
 - Paid pack: https://benthepythondev.gumroad.com/l/plwkgl ($59 one time)
 - Skill: https://raw.githubusercontent.com/benthepythondev00/snapchat-stories-ops-pack-starter/main/SKILL.md
 - OpenAPI 3.1: https://raw.githubusercontent.com/benthepythondev00/snapchat-stories-ops-pack-starter/main/openapi-3.1.json

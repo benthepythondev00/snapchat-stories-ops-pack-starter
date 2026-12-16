@@ -433,6 +433,13 @@ class AssetTests(unittest.TestCase):
         prop_types = {prop["type"] for prop in api["properties"]}
         self.assertTrue({"OpenAPI", "Documentation", "GitHub", "Postman", "AI Skill"} <= prop_types)
         llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
+        postman = "https://www.postman.com/benthepythondev0/snapchat-stories-ops-pack-starter/overview"
+        for text in (skill, llms, json.dumps(apis)):
+            self.assertNotIn("benthepythondev00.github.io/snapchat-stories-ops-pack", text)
+        self.assertIn(postman, skill)
+        self.assertIn(postman, llms)
+        self.assertIn(postman, json.dumps(apis))
+        self.assertIn("Postman Workspace", prop_types)
         for needle in (
             "github.com/benthepythondev00/snapchat-stories-ops-pack-starter",
             "benthepythondev.gumroad.com/l/plwkgl",
@@ -457,6 +464,7 @@ class AssetTests(unittest.TestCase):
         self.assertTrue(all(row["story_status"] in ("active", "highlight", "expired") for row in rows))
 
     def test_readme_and_license_and_ci(self):
+        postman = "https://www.postman.com/benthepythondev0/snapchat-stories-ops-pack-starter/overview"
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("https://benthepythondev.gumroad.com/l/plwkgl", readme)
         self.assertIn("$59", readme)
@@ -467,11 +475,14 @@ class AssetTests(unittest.TestCase):
         self.assertIn('"3.9"', ci)
         self.assertIn('"3.12"', ci)
         self.assertIn("unittest discover", ci)
+        self.assertIn("ubuntu-24.04", ci)
+        self.assertIn(postman, readme)
+        self.assertNotIn("benthepythondev00.github.io/snapchat-stories-ops-pack", readme)
         review = (ROOT / ".github" / "workflows" / "story-review.yml").read_text(encoding="utf-8")
         self.assertIn("story_ops.py review", review)
 
     def test_no_em_or_en_dashes_in_docs(self):
-        for name in ("README.md", "SKILL.md", "llms.txt"):
+        for name in ("README.md", "SKILL.md", "llms.txt", "apis.json", "context7.json"):
             text = (ROOT / name).read_text(encoding="utf-8")
             self.assertNotIn("\u2014", text, name)
             self.assertNotIn("\u2013", text, name)
